@@ -2,6 +2,10 @@ const accordionButtonElements = document.querySelectorAll(
   ".policy-item__accordion",
 );
 
+const accordionButtonArrowsElements = document.querySelectorAll(
+  ".policy-item__accordion-icon",
+);
+
 for (let i = 0; i < accordionButtonElements.length; i++) {
   accordionButtonElements[i].addEventListener("click", function () {
     let accordionContent = this.nextElementSibling;
@@ -14,3 +18,5 @@ for (let i = 0; i < accordionButtonElements.length; i++) {
     }
   });
 }
+
+accordionButtonArrowsElements.forEach((item) => console.log(item));
