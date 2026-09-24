@@ -77,7 +77,7 @@
   text-align: left;
   font-size: 1rem;
   font-family: "Afacad", sans-serif;
-  font-weight: 400;
+  font-weight: 500;
 }
 @media only screen and (min-width: 600px) {
   .policy-item__accordion-title {
@@ -87,11 +87,24 @@
 .policy-item__accordion-icon {
   height: 1.3rem;
 }
-.policy-item__description {
+.policy-item__accordion-icon--rotate {
+  transform: rotate(180deg);
+}
+.policy-item__accordion-subtitle {
+  font-weight: 500;
+}
+.policy-item__description--hidden {
+  display: none;
+}
+.policy-item__description--visible {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.policy-item__description--justified-text {
   text-align: justify;
   text-align-last: left;
   word-spacing: 0.1rem;
-  display: none;
   overflow: hidden;
 }
 
@@ -299,22 +312,51 @@ body {
 }
 
 .footer {
-  height: 6rem;
+  padding: 2rem;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 0.3rem;
+  gap: 2rem;
+}
+@media only screen and (min-width: 600px) {
+  .footer {
+    align-items: center;
+  }
 }
 @media only screen and (min-width: 1000px) {
   .footer {
-    flex-direction: row;
-    gap: 2rem;
+    background-color: rgb(30, 30, 30);
+  }
+}
+.footer__logo, .footer__address-section, .footer__contact-section {
+  color: rgb(30, 30, 30);
+}
+@media only screen and (min-width: 600px) {
+  .footer__logo, .footer__address-section, .footer__contact-section {
+    text-align: center;
+  }
+}
+@media only screen and (min-width: 1000px) {
+  .footer__logo, .footer__address-section, .footer__contact-section {
+    color: rgb(255, 253, 251);
+  }
+}
+.footer__actions {
+  display: flex;
+  flex-direction: column;
+}
+@media only screen and (min-width: 600px) {
+  .footer__actions {
+    text-align: center;
   }
 }
 .footer__link {
   color: rgb(30, 30, 30);
   text-decoration: none;
+}
+@media only screen and (min-width: 1000px) {
+  .footer__link {
+    color: rgb(255, 253, 251);
+  }
 }
 
 /*# sourceMappingURL=main.css.map */

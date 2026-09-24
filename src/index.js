@@ -2,21 +2,27 @@ const accordionButtonElements = document.querySelectorAll(
   ".policy-item__accordion",
 );
 
-const accordionButtonArrowsElements = document.querySelectorAll(
+const accordionArrowElements = document.querySelectorAll(
   ".policy-item__accordion-icon",
 );
 
 for (let i = 0; i < accordionButtonElements.length; i++) {
   accordionButtonElements[i].addEventListener("click", function () {
     let accordionContent = this.nextElementSibling;
-    if (accordionContent.getAttribute("data-display") === "none") {
-      accordionContent.style.display = "block";
-      accordionContent.setAttribute("data-display", "block");
+    if (accordionContent.getAttribute("data-visibility") === "hidden") {
+      accordionContent.classList.remove("policy-item__description--hidden");
+      accordionContent.classList.add("policy-item__description--visible");
+      accordionContent.setAttribute("data-visibility", "visible");
+      accordionArrowElements[i].classList.add(
+        "policy-item__accordion-icon--rotate",
+      );
     } else {
-      accordionContent.style.display = "none";
-      accordionContent.setAttribute("data-display", "none");
+      accordionContent.classList.remove("policy-item__description--visible");
+      accordionContent.classList.add("policy-item__description--hidden");
+      accordionContent.setAttribute("data-visibility", "hidden");
+      accordionArrowElements[i].classList.remove(
+        "policy-item__accordion-icon--rotate",
+      );
     }
   });
 }
-
-accordionButtonArrowsElements.forEach((item) => console.log(item));
