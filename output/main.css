@@ -74,12 +74,17 @@
 
 .privacy-policy__item {
   color: rgb(30, 30, 30);
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+@media only screen and (min-width: 1000px) {
+  .privacy-policy__item {
+    margin-bottom: 2rem;
+  }
 }
 
 .policy-item__accordion {
   width: 100%;
-  border-bottom: 1px solid rgb(30, 30, 30);
+  border-bottom: 1px solid rgb(61.7647058824%, 61.7647058824%, 61.7647058824%);
   padding-bottom: 0.5rem;
   margin-bottom: 1rem;
   transition: 0.4s;
@@ -117,12 +122,20 @@
   display: flex;
   flex-direction: column;
   gap: 2rem;
+  width: 95%;
 }
 .policy-item__description--justified-text {
   text-align: justify;
   text-align-last: left;
   word-spacing: 0.1rem;
   overflow: hidden;
+}
+.policy-item__ordered-list {
+  list-style-type: decimal;
+  padding-left: 1rem;
+  width: 90%;
+  display: grid;
+  gap: 0.5rem;
 }
 
 * {
@@ -159,7 +172,7 @@ body {
 }
 @media only screen and (min-width: 1000px) {
   .container__privacy-policy {
-    width: 600px;
+    width: 900px;
   }
 }
 
