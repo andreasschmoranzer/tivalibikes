@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1200" viewBox="0 0 1440 1200" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#1C1B1A" aria-hidden="true">
+  <!-- Streckenlinie (doppelte Spur) mit Kilometer-Strichen -->
+  <g opacity="0.16">
+    <path stroke-width="1" vector-effect="non-scaling-stroke" d="M1080 0V480Q1080 540 1020 540H420Q360 540 360 600V1200"/>
+    <path stroke-width="0.6" vector-effect="non-scaling-stroke" d="M1090 0V480Q1090 550 1020 550H420Q370 550 370 600V1200"/>
+    <path stroke-width="0.6" vector-effect="non-scaling-stroke" d="M1068 120H1102M1068 240H1102M1068 360H1102M348 720H382M348 840H382M348 960H382M348 1080H382"/>
+  </g>
+  <!-- Kilometerpunkte mit Akzentfarbe -->
+  <g opacity="0.45">
+    <circle cx="1085" cy="160" r="9" fill="#FFFDFB" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <circle cx="1085" cy="160" r="3.5" fill="#4F6B6E" stroke="none"/>
+    <circle cx="720" cy="545" r="9" fill="#FFFDFB" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <circle cx="720" cy="545" r="3.5" fill="#4F6B6E" stroke="none"/>
+    <circle cx="365" cy="900" r="9" fill="#FFFDFB" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <circle cx="365" cy="900" r="3.5" fill="#4F6B6E" stroke="none"/>
+  </g>
+  <!-- Beschriftung: Afacad greift nur bei Inline-Einbindung, sonst Ersatzschrift -->
+  <g opacity="0.32" fill="#1C1B1A" stroke="none" font-family="Afacad, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.4">
+    <text x="1110" y="164">KM 00</text>
+    <text x="720" y="578" text-anchor="middle">KM 24</text>
+    <text x="340" y="904" text-anchor="end">KM 48</text>
+  </g>
+</svg>
